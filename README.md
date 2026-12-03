@@ -1,2 +1,2 @@
 # -Application-Of-Information-Technologies-
-This is a repos for assignments and works in semster 1, BSCS, for ICT!!
+This is a repository for semester 1 final project --- Khadijah Babar F26BSCS032
